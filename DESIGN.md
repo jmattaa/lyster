@@ -93,22 +93,22 @@ components:
 
 **Creative North Star: "The Printed Room"**
 
-Lyster looks like a menu printed on good paper and laid on a plain table: warm beige ground, one confident cobalt field, a brass rule holding the line. The room is not illustrated; it is photographed. The homepage opens with a full-bleed band split between a cobalt copy plane and a real, daylight photograph of the dining room. The page is bright and airy, never solemn; the luxury is in the craft, not in the lighting.
+Lyster looks like a menu printed on good paper and laid on a plain table: warm beige ground, one confident cobalt field, a brass rule holding the line. The room is not illustrated; it is photographed. The homepage opens with a real, daylight photograph of the dining room filling the entire viewport, cobalt-washed so the wordmark, promise and actions can sit directly on it. The page is bright and airy, never solemn; the luxury is in the craft, not in the lighting.
 
 The about spread carries the restaurant's definition. A side label and a monumental statement sit against a tall standfirst; beneath them, two equal columns on Chalk Paper set the Swedish kitchen beside the European table, and three numbered principles close the spread. It reads as a printed editorial page, not a card grid.
 
 The system is deliberately undecorated. There are no shadows, gradients, rounded cards, or glass. Depth comes from flat tonal layers - paper against cobalt against brass - and from planes meeting on clean edges, like printed sheets laid side by side. Type carries most of the personality: one Swedish grotesk in monumental and whisper sizes, with true italics for emphasis, tight negative tracking on the large end, and generous letterspacing on the small end. Layout is asymmetric and editorial, but always readable as a restaurant site first.
 
-Motion is precise and editorial: the hero photograph wipes into place once, section copy reveals as it enters, and the menu rail marks the current category. Nothing floats, bounces, or loops. If motion cannot clarify a change of state, it is left out.
+Motion is precise and editorial: the hero wordmark unmasks once, section copy reveals as it enters, and the menu rail marks the current category. Nothing floats, bounces, or loops. If motion cannot clarify a change of state, it is left out.
 
 **Key Characteristics:**
 - Warm beige paper ground with a subtle 128px noise texture.
-- Cobalt is a room you walk into (hero band, proof band, booking band), not a global theme.
+- Cobalt is a room you walk into (the washed full-viewport hero, proof band, booking band), not a global theme.
 - Brass appears as 1px rules, small dots, underlines, and one large disc.
 - Square corners everywhere; the only curves are circles (the proof photo crop, the booking disc, the mark).
 - One typeface, used from 0.68rem captions to a 12.5rem wordmark, with a real italic cut.
-- Exactly one authored glyph: the brand Mark. Everything else is type, photography, rule, and a live map.
-- Real photography, never illustration: a full-bleed band in the hero and a circular crop in the proof.
+- One restaurant logo, used in the header, mobile dialog and footer, and as the favicon. Everything else is type, photography, rule, and a live map.
+- Real photography, never illustration: a full-viewport hero and a circular crop in the proof.
 - Flat at rest: no box-shadows, no gradients, no glass, no rounded cards.
 
 ## Colors
@@ -117,7 +117,7 @@ A warm paper neutral, one deep cobalt, and a brass accent, with ingredient color
 
 ### Primary
 
-- **Cobalt Field** (#1e3a5f): Primary brand field. It fills the hero copy plane, the proof band, the booking band, and primary buttons. White-on-cobalt is the default high-contrast pairing.
+- **Cobalt Field** (#1e3a5f): Primary brand field. It washes the hero photograph at 75% and fills the proof band, the booking band, and primary buttons. White-on-cobalt is the default high-contrast pairing.
 - **Late Cobalt** (#142a45): The darkest field, used for the booking band where the gold disc and gold button need more separation.
 
 ### Secondary
@@ -180,37 +180,37 @@ A warm paper neutral, one deep cobalt, and a brass accent, with ingredient color
 
 A 12-column editorial grid inside a 1560px shell. Gutters are `clamp(1.25rem, 4.2vw, 4.5rem)` and section rhythm is `clamp(5.5rem, 11vw, 10.5rem)`.
 
-Compositions rarely fill all twelve columns symmetrically. The homepage opens with the wordmark, then a full-bleed band: a cobalt copy plane on the left and a photograph on the right, split roughly 5/7. The about spread sets a side label in column 1, a monumental statement at columns 2–8, and a standfirst at 9–12 aligned to the statement's baseline; beneath it, a two-column definition on Chalk Paper gives the Swedish kitchen and the European table equal width, and three principles run across the full base. The proof band puts a circular photo at columns 1–5 and copy at 7–12. The menu page opens with a typographic hero: the title sits low at left, the introduction and service facts occupy the right column, and the two align on their bottom edge. Below it, a type-only rail at columns 1–3 faces the dishes at columns 5–12. Asymmetry is structural, not decorative: one side carries the photograph or the navigation, the other carries the reading.
+Compositions rarely fill all twelve columns symmetrically. The homepage opens with a full-viewport photograph: the wordmark sits high in the shell, and the promise, actions and service facts sit low in a 46rem measure, both directly on the cobalt-washed image. The about spread sets a side label in column 1, a monumental statement at columns 2–8, and a standfirst at 9–12 aligned to the statement's baseline; beneath it, a two-column definition on Chalk Paper gives the Swedish kitchen and the European table equal width, and three principles run across the full base. The proof band puts a circular photo at columns 1–5 and copy at 7–12. The menu page opens with a typographic hero: the title sits low at left, the introduction and service facts occupy the right column, and the two align on their bottom edge. Below it, a type-only rail at columns 1–3 faces the dishes at columns 5–12. Asymmetry is structural, not decorative: one side carries the photograph or the navigation, the other carries the reading.
 
-The sticky system is explicit. The header is 72px. The menu category nav sticks directly beneath it at `top: 72px`, and the menu rail sticks at `top: 136px`. Anchor scroll margins clear both (`header + 70px` for menu categories and lunch; 134px on mobile, where the header is 64px).
+The sticky system is explicit. The header is 72px: transparent over the home hero, then paper-backed once the page scrolls. The menu category nav sticks directly beneath it at `top: 72px`, and the menu rail sticks at `top: 136px`. Anchor scroll margins clear both (`header + 70px` for menu categories and lunch; 134px on mobile, where the header is 64px).
 
 Breakpoints are coarse and content-led:
 
-- **1100px:** the hero band keeps its 5/7 split but tightens; the proof image begins to shrink and side-by-side proportions loosen.
-- **900px:** the 12-column grid collapses to stacked blocks; the about side label steps out, the statement and standfirst run full width, and the two-column definition becomes one; the hero band stacks with the photograph above the cobalt copy; the menu rail leaves the viewport and dishes run full width.
+- **1100px:** the hero wordmark and copy measure tighten; the proof image begins to shrink and side-by-side proportions loosen.
+- **900px:** the 12-column grid collapses to stacked blocks; the about side label steps out, the statement and standfirst run full width, and the two-column definition becomes one; the hero copy stacks below the wordmark inside the same full-screen image; the menu rail leaves the viewport and dishes run full width.
 - **640px:** type steps down, the wordmark takes over the viewport width, the mobile navigation opens as a full-screen `<dialog>`, and dense meta rows wrap. Booking stays inside the page; there is no fixed bottom bar.
 
 ### Named Rules
 
 **The One Object Rule.** Each composition has one dominant object - the photograph, a statement - and gives it real space. Do not fill the remaining columns with decoration, and do not repeat the object to create rhythm.
 
-**The One Glyph Rule.** The site authors exactly one glyph: the brand Mark. The photograph is real, not drawn. Arrows are typographic characters, the map is a live embed, and no other hand-drawn illustration is added.
+**The One Glyph Rule.** The site uses exactly one brand image: the supplied Lyster logo. The photograph is real, not drawn. Arrows are typographic characters, the map is a live embed, and no other hand-drawn illustration is added.
 
-**The Clear The Header Rule.** Anything sticky or anchored must account for the 72px header plus the 64px menu nav; content never lands underneath them.
+**The Clear The Header Rule.** Anything sticky or anchored must account for the 72px header plus the 64px menu nav; the one deliberate exception is the home hero, whose image and wordmark sit under the transparent header until it turns paper on scroll.
 
 ## Elevation & Depth
 
-There are no shadows and no gradients. The system is flat by doctrine. Depth is conveyed by three devices only: tonal layering (paper, cobalt, brass), flat planes meeting on clean edges (the cobalt copy plane against the hero photograph, the brass ring around a photograph), and the page's own scroll order. Emphasis is typographic: a true italic and a color shift, not an inset highlight or elevation.
+There are no shadows and no gradients. The system is flat by doctrine. Depth is conveyed by three devices only: tonal layering (paper, cobalt, brass), flat planes meeting on clean edges (the cobalt wash over the hero photograph, the brass ring around a photograph), and the page's own scroll order. Emphasis is typographic: a true italic and a color shift, not an inset highlight or elevation.
 
 ### Named Rules
 
 **The Flat Plane Rule.** No `box-shadow`, no blur, no glass, no gradient fills. If a surface needs separation, change its paper tone or put a 1px rule next to it.
 
-**The Printed Overlap Rule.** Objects may overlap like misregistered print, but they stay flat. The proof photo sits inside its ring; the cobalt copy plane and the hero photograph meet on a clean edge; neither casts anything.
+**The Printed Overlap Rule.** Objects may overlap like misregistered print, but they stay flat. The proof photo sits inside its ring; the hero copy sits on a flat cobalt wash over the photograph; neither casts anything.
 
 ## Shapes
 
-Square corners are the default; `border-radius: 0` is the unstated rule for buttons, fields, bands, and cards. The only curves are complete circles: the brand mark, the booking disc, and the circular proof photo crop. Circular forms are always objects, never containers for text.
+Square corners are the default; `border-radius: 0` is the unstated rule for buttons, fields, bands, and cards. The only curves are complete circles: the logo, the booking disc, and the circular proof photo crop. Circular forms are always objects, never containers for text.
 
 Borders are thin and purposeful: 1px for rules, dividers, focus outlines, and the brass ring; 2px for the menu category head rule and the cobalt category underline. Thick one-sided accent borders are forbidden - they read as a card template, not a printed page. The clay-colored side tab that once marked the booking note has been replaced by a 1px brass top rule.
 
@@ -247,7 +247,7 @@ There are no form fields in the product. Booking is an external link; the demo n
 
 ### Navigation
 
-- **Desktop:** 72px header on paper, wordmark left, three text links right, brass-filled "Boka bord" button far right. Links are 0.9rem, quiet; hover draws a brass underline. Active page is marked with `aria-current` and a brass underline.
+- **Desktop:** 72px header, paper-backed everywhere except the top of the home page, where it floats transparent over the hero and its "Boka bord" button turns brass. A 56px logo stands alone on the left, three text links sit right, and the booking button sits far right. Links are 0.9rem, quiet; hover draws a brass underline. Active page is marked with `aria-current` and a brass underline.
 - **Mobile:** below 900px the links collapse into a full-screen dark `<dialog>` with large stacked links, contact details, and Instagram. Index numbers were removed: the links are the navigation, not a numbered list. Focus moves to the close button on open and returns to the toggle on close.
 - **Menu page:** a second sticky nav under the header lists all categories. The active category is brass-underlined; the track scrolls horizontally on narrow screens and keeps the active link in view. Beneath it, a typographic rail carries service hours and a note instead of a sticky illustration.
 
@@ -259,15 +259,15 @@ The homepage's `Om oss` section is an editorial spread rather than a card grid. 
 
 A dish is a single row: name and dietary tags on the left, a dotted leader, price on the right, description underneath in Soft Ink. The leader is a 1px dotted rule that aligns prices without a table. Prices are tabular where they stack. Category counts sit below the category heading, not above it.
 
-### Hero Band
+### Full-Screen Hero
 
-The homepage's full-bleed photograph band. On desktop it is a 5/7 split: a Cobalt Field copy plane on the left and a real dining-room photograph on the right, edge to edge, framed top and bottom by a 1px brass rule. The panel carries the promise, a Gold primary "Boka bord", a quiet ghost "Läs menyn", and the live open status above the full address. The photograph fills its side with `object-fit: cover` and a slight `saturate(0.95) contrast(1.02)` grade, never a dark overlay. Below 900px the band stacks, photograph first at `clamp(15rem, 54vw, 24rem)` tall, cobalt copy beneath; the photo wipes open once on entry and is static under reduced motion. No caption, footnote, or credit text sits under the band.
+The homepage opens on the dining room at `min-height: 100svh`: a real photograph fills the viewport with `object-fit: cover` and a slight `saturate(0.95) contrast(1.02)` grade, under a flat 75% Cobalt Field wash that keeps Chalk Paper and Pale Brass type legible without a gradient or shadow. The giant LYSTER wordmark sits high in the shell with a Pale Brass Y and dot; the promise, a Gold primary "Boka bord", a quiet ghost "Se menyn", the live open status and the full address sit low in a 46rem measure above a 1px pale rule. The header floats over the image until the first scroll, when it becomes paper-backed. The wordmark unmasks once on entry and is static under reduced motion. No caption, footnote, or credit text sits on the hero.
 
-The band is designed to accept the owner's own photograph without layout changes. Supply a bright, daylight landscape at least 2400px wide (4:3 or 3:2), with the room's focal point around the centre-right, and export WebP at 2400px and 1200px. Replace `hero-rum-2400.webp` and `hero-rum-1200.webp`, keep the same filenames, and update the alt text. Do not substitute an illustration, a dark food still, or a photo with baked-in text.
+The hero is designed to accept the owner's own photograph without layout changes. Supply a bright, daylight landscape at least 2400px wide (4:3 or 3:2), with the room's focal point around the centre, and export WebP at 2400px and 1200px. Replace `hero-rum-2400.webp` and `hero-rum-1200.webp`, keep the same filenames, and update the alt text. Do not substitute an illustration, a dark food still, or a photo with baked-in text.
 
-### Brand Mark
+### Restaurant Logo
 
-The only authored glyph: a 64×64 circle split into cobalt, brass, and chalk fields with a small bright centre. It appears in the header, mobile dialog, and footer, and doubles as the favicon. It is decorative wherever the wordmark already names the restaurant.
+The only brand image is the supplied `lysterlogo.png`. It is optimized to `images/lyster-logo-128.png` for the header, mobile dialog and footer, and to `favicon.png` for the browser tab. In the header and mobile dialog it is the only home link and is labelled for screen readers; in the footer it sits beside the wordmark, where it stays decorative.
 
 ### Booking Band
 
@@ -289,10 +289,10 @@ Four-column paper footer: brand and tagline, contact, hours, and follow links. B
 - **Do** use cobalt as a full-width band or a contained stage, and pair it with Chalk Paper text.
 - **Do** draw brass as a 1px rule, a dot, an underline, a small inset panel, or the single booking disc.
 - **Do** keep corners square and separation flat; change tone or add a hairline instead of a shadow.
-- **Do** use the brand mark and the circular proof photo as the only curved forms.
+- **Do** use the restaurant logo and the circular proof photo as the only curved forms.
 - **Do** set headings without eyebrow labels above them, and let the copy beneath them carry the explanation; a side label beside a statement is allowed.
 - **Do** use the real italic cut for emphasis inside headings, in cobalt on paper or pale brass on cobalt.
-- **Do** use a real, bright photograph for the hero and keep the full-bleed band free of overlays and decoration.
+- **Do** use a real, bright photograph for the hero and keep it edge to edge, with only the flat cobalt wash and type on top.
 - **Do** keep the glyph count at one: the Mark. Let type, photography, rules, and the map do the rest.
 - **Do** give the mobile viewport the same hierarchy: one idea, one object, one primary action per screen.
 

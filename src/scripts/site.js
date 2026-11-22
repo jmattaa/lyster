@@ -7,6 +7,19 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/* Header over the full-bleed hero ---------------------------------------- */
+
+const siteHeader = $('[data-site-header]');
+
+if (siteHeader?.hasAttribute('data-over-hero')) {
+  const syncHeader = () => {
+    siteHeader.dataset.scrolled = String(window.scrollY > 24);
+  };
+
+  syncHeader();
+  window.addEventListener('scroll', syncHeader, { passive: true });
+}
+
 /* Mobile navigation ------------------------------------------------------- */
 
 const dialog = $('#mobilnav');
