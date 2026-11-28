@@ -6,25 +6,20 @@
 @theme {
   --font-sans: 'Familjen Grotesk Variable', 'Familjen Grotesk', 'Helvetica Neue', sans-serif;
 
-  --color-paper: #f4eddf;
-  --color-paper-2: #eadfcb;
-  --color-paper-3: #fbf7ee;
-  --color-ink: #1b1a17;
-  --color-ink-soft: #4d483f;
-  --color-ink-faint: #726b5f;
+  /* Sampled from lysterlogo.png: cream #f8f3e5, black #000000, gold #a8681b.
+     The remaining tones are tints and shades of those three logo colors. */
+  --color-paper: #f8f3e5;
+  --color-paper-2: #e9e2d0;
+  --color-paper-3: #fdfaf1;
+  --color-ink: #000000;
+  --color-ink-soft: #45433f;
+  --color-ink-faint: #575550;
+  --color-ink-panel: #121212;
 
-  --color-cobalt: #1e3a5f;
-  --color-cobalt-deep: #142a45;
-
-  --color-gold: #a97e34;
-  --color-gold-ink: #7d5a1e;
-  --color-gold-bright: #c49a4a;
-  --color-gold-pale: #eed8a7;
-
-  --color-lingon: #8c3a36;
-  --color-dill: #3f5f49;
-  --color-brown: #8a5a3b;
-  --color-brown-light: #a9744c;
+  --color-gold: #a8681b;
+  --color-gold-ink: #865316;
+  --color-gold-bright: #c1945b;
+  --color-gold-pale: #e0c9a8;
 
   --spacing-gutter: clamp(1.25rem, 4.2vw, 4.5rem);
   --spacing-section: clamp(5.5rem, 11vw, 10.5rem);
@@ -54,8 +49,8 @@
   }
 
   ::selection {
-    background: var(--color-cobalt);
-    color: var(--color-paper-3);
+    background: var(--color-gold);
+    color: var(--color-ink);
   }
 
   :focus-visible {
@@ -143,7 +138,6 @@
       --color-paper-2: #fff;
       --color-ink: #000;
       --color-ink-soft: #222;
-      --color-cobalt: #000;
       --color-gold: #000;
     }
 

@@ -13,8 +13,8 @@ const heroTone = onHome
   : 'border-ink/14 bg-paper text-ink';
 const btnNav = `group relative isolate ml-2 inline-flex min-h-[2.6rem] cursor-pointer items-center justify-center gap-3 overflow-hidden border-0 px-[1.15rem] py-[0.7rem] text-[0.9rem] font-semibold leading-[1.1] tracking-[0.01em] no-underline transition-[color] duration-[260ms] ease-brand before:absolute before:inset-0 before:-z-10 before:origin-left before:scale-x-0 before:transition-transform before:duration-[380ms] before:ease-brand hover:no-underline hover:before:scale-x-100 active:translate-y-px max-md:hidden ${
     onHome
-      ? 'bg-gold text-ink before:bg-paper-3 hover:text-cobalt'
-      : 'bg-cobalt text-paper-3 before:bg-gold-bright hover:text-ink'
+      ? 'bg-gold text-ink before:bg-paper-3 hover:text-gold-ink'
+      : 'bg-ink text-paper-3 before:bg-gold-bright hover:text-ink'
   }`;
 const brand = 'inline-flex min-h-11 flex-none items-center no-underline hover:no-underline';
 ---
@@ -65,7 +65,7 @@ const brand = 'inline-flex min-h-11 flex-none items-center no-underline hover:no
 
 <dialog
   id="mobilnav"
-  class="m-0 h-full max-h-none w-full max-w-none border-0 bg-cobalt p-0 text-paper-3 backdrop:bg-cobalt open:flex open:animate-nav-in open:flex-col"
+  class="m-0 h-full max-h-none w-full max-w-none border-0 bg-ink p-0 text-paper-3 backdrop:bg-ink open:flex open:animate-nav-in open:flex-col"
   aria-label="Huvudmeny"
 >
   <div class="flex min-h-18 items-center justify-between border-b border-paper-3/22 px-gutter max-md:min-h-16">

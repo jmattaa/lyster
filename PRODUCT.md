@@ -40,7 +40,7 @@ Guests arrive from search, Instagram, or word of mouth. The common path is: what
 - Name: Lyster.
 - Concept: modern husmanskost: Swedish husmanskost plus familiar dishes from other European kitchens.
 - Voice: warm, grounded, generous. Short sentences, no clichés, no luxury bluster.
-- Palette is fixed: beige, blue, and gold.
+- Palette is fixed to the logo's cream, black, and gold; no blue or fourth hue.
 
 ## Evidence on Hand
 
