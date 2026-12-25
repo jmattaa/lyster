@@ -59,7 +59,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <div class="mt-[clamp(2rem,4vw,3rem)] flex flex-wrap justify-between gap-x-6 gap-y-3 border-t border-paper-3/35 pt-[0.95rem] text-[0.82rem] leading-[1.5] text-paper-3/85 max-md:justify-start max-sm:gap-[0.6rem]">
           <span class="group inline-flex items-center gap-2 max-sm:w-auto" data-open-status>
             <span class="h-[0.42rem] w-[0.42rem] flex-none rounded-[50%] bg-gold-pale group-data-[open=false]:bg-paper-3/42" aria-hidden="true"></span>
-            <span data-open-text>Lunch tis–fre 11.30–14.00</span>
+            <span data-open-text>Lunch mån–fre 11–14 · kväll från 16</span>
           </span>
           <span class="max-sm:w-full"><a class="inline-block py-[0.3rem] -my-[0.3rem] no-underline hover:text-gold-pale" href="#hitta">Luntmakargatan 42, 111 37 Stockholm</a></span>
         </div>
@@ -132,11 +132,12 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
         <div class="mt-[clamp(2rem,4vw,3rem)]">
           <h3 class={meta}>Öppettider</h3>
           <dl>
-            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Tisdag–fredag</dt><dd class="tabular-nums whitespace-nowrap">11.30–23.00</dd></div>
-            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Lördag</dt><dd class="tabular-nums whitespace-nowrap">12.00–23.00</dd></div>
-            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Söndag–måndag</dt><dd class="tabular-nums whitespace-nowrap">Stängt</dd></div>
+            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Måndag–torsdag</dt><dd class="tabular-nums whitespace-nowrap">11–14 · 16–23</dd></div>
+            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Fredag</dt><dd class="tabular-nums whitespace-nowrap">11–14 · 16–00</dd></div>
+            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Lördag</dt><dd class="tabular-nums whitespace-nowrap">14–00</dd></div>
+            <div class="flex items-baseline justify-between gap-8 border-t border-ink/16 py-[0.7rem] last:border-b"><dt class="font-medium">Söndag</dt><dd class="tabular-nums whitespace-nowrap">14–22</dd></div>
           </dl>
-          <p class="mt-4 text-[0.82rem] text-ink-soft">Lunchen serveras tis–fre 11.30–14.00. Köket stänger 22.30.</p>
+          <p class="mt-4 text-[0.82rem] text-ink-soft">Lunchen serveras mån–fre 11–14. Mellan 14 och 16 har vi stängt.</p>
         </div>
       </div>
     </div>

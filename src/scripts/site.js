@@ -91,12 +91,15 @@ if (reduceMotion || !('IntersectionObserver' in window)) {
 const statusElements = $$('[data-open-status]');
 
 if (statusElements.length) {
+  const minutesInDay = 24 * 60;
   const schedule = {
-    2: { open: 11 * 60 + 30, close: 23 * 60 }, // tisdag
-    3: { open: 11 * 60 + 30, close: 23 * 60 }, // onsdag
-    4: { open: 11 * 60 + 30, close: 23 * 60 }, // torsdag
-    5: { open: 11 * 60 + 30, close: 23 * 60 }, // fredag
-    6: { open: 12 * 60, close: 23 * 60 }, // lördag
+    0: [[14 * 60, 22 * 60]], // söndag
+    1: [[11 * 60, 14 * 60], [16 * 60, 23 * 60]], // måndag
+    2: [[11 * 60, 14 * 60], [16 * 60, 23 * 60]], // tisdag
+    3: [[11 * 60, 14 * 60], [16 * 60, 23 * 60]], // onsdag
+    4: [[11 * 60, 14 * 60], [16 * 60, 23 * 60]], // torsdag
+    5: [[11 * 60, 14 * 60], [16 * 60, minutesInDay]], // fredag
+    6: [[14 * 60, minutesInDay]], // lördag
   };
 
   const dayNames = ['sön', 'mån', 'tis', 'ons', 'tors', 'fre', 'lör'];
@@ -109,8 +112,9 @@ if (statusElements.length) {
   });
 
   const time = (minutes) => {
-    const hours = Math.floor(minutes / 60);
-    const rest = String(minutes % 60).padStart(2, '0');
+    const total = minutes % minutesInDay;
+    const hours = String(Math.floor(total / 60)).padStart(2, '0');
+    const rest = String(total % 60).padStart(2, '0');
     return `${hours}.${rest}`;
   };
 
@@ -123,26 +127,36 @@ if (statusElements.length) {
       parts.weekday
     ];
     const now = Number(parts.hour) * 60 + Number(parts.minute);
-    const today = schedule[dayIndex];
+
+    const sessions = [];
+    for (let offset = -1; offset <= 7; offset += 1) {
+      const day = (dayIndex + offset + 7) % 7;
+      for (const [open, close] of schedule[day]) {
+        sessions.push({
+          start: offset * minutesInDay + open,
+          end: offset * minutesInDay + close,
+          open,
+          close,
+          day,
+          offset,
+        });
+      }
+    }
+
+    const current = sessions.find((session) => now >= session.start && now < session.end);
+    const next = sessions.find((session) => session.start > now);
     let label = '';
     let isOpen = false;
 
-    if (today && now >= today.open && now < today.close) {
+    if (current) {
       isOpen = true;
       label =
-        now < 14 * 60
+        current.open === 11 * 60 && current.close === 14 * 60
           ? 'Öppet · lunch till 14.00'
-          : `Öppet nu · stänger ${time(today.close)}`;
-    } else if (today && now < today.open) {
-      label = `Stängt nu · öppnar ${time(today.open)}`;
-    } else {
-      for (let step = 1; step <= 7; step += 1) {
-        const nextDay = (dayIndex + step) % 7;
-        const next = schedule[nextDay];
-        if (!next) continue;
-        label = `Stängt nu · öppnar ${dayNames[nextDay]} ${time(next.open)}`;
-        break;
-      }
+          : `Öppet nu · stänger ${time(current.close)}`;
+    } else if (next) {
+      const day = next.offset === 0 ? '' : `${dayNames[next.day]} `;
+      label = `Stängt nu · öppnar ${day}${time(next.open)}`;
     }
 
     statusElements.forEach((element) => {
