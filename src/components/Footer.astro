@@ -1,6 +1,7 @@
 ---
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 import Mark from './Mark.astro';
+import InstaLogo from './InstaLogo.astro';
 
 const year = new Date().getFullYear();
 
@@ -28,8 +29,8 @@ const footerLink = 'inline-block py-[0.2rem] text-inherit no-underline hover:tex
           111 37 Stockholm
         </address>
         <p class="mt-4 text-[0.9rem] leading-[1.65] text-paper-3/78">
-          <a class={footerLink} href="tel:+46812345678">08–123 45 678</a><br />
-          <a class={footerLink} href="mailto:hej@lyster.se">hej@lyster.se</a>
+          <a class={footerLink} href="tel:+46721886533">+467-218 86 533</a><br />
+          <a class={footerLink} href="mailto:boka@lysterrestaurang.se">boka@lysterrestaurang.se</a>
         </p>
       </div>
 
@@ -45,7 +46,7 @@ const footerLink = 'inline-block py-[0.2rem] text-inherit no-underline hover:tex
       <div class="col-span-2 max-md:col-span-6 max-sm:col-[1/13]">
         <h3 class="text-[0.72rem] font-semibold uppercase leading-none tracking-[0.16em] text-gold-pale">Följ</h3>
         <p class="mt-4 text-[0.9rem] leading-[1.65] text-paper-3/78">
-          <a class={footerLink} href="https://www.instagram.com/lysterrestaurangobar" rel="noopener">Instagram</a><br />
+          <a class={footerLink} href="https://www.instagram.com/lysterrestaurangobar" rel="noopener"><InstaLogo />Instagram</a><br />
           <a class={footerLink} href={`${base}/meny/`}>Menyn</a><br />
           <a class={footerLink} href="#boka" data-booking-link>Boka bord</a>
         </p>
